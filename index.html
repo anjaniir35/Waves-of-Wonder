@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <title>Waves of Wonder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+    
+<body>
+<div class="navbar">
+    <ul>
+        <li><a href="#about">Event Information</a></li>
+        <li><a href="https://www.laguardiaairport.com">LaGuardia Airport</a></li>
+        <li><a href="https://laguardiab.com/our-story/terminal-b-experience/">Terminal B Experience</a></li>
+        <li><a href="#links">Additional Links</a></li>
+
+        <li><button id="theme-button">Toggle Dark Mode</button></li>
+    </ul>
+</div>
+
+    <div class="header-container">
+        <div class="header-item">
+        </div>
+        
+        <div class="header-item">
+            <h1>Waves of Wonder</h1>
+            <h3>Six years of Terminal B's water feature.</h3>
+
+            <button class="header-button" type="button">RSVP Now</button>
+            <button class="header-button" type="button">View Event Details</button>
+        </div>
+    </div>
+
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/W3gIWJu07Rw"
+        title="Terminal B Water Feature"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+
+        <h2 id="about">About the Event</h2>
+        <p class="revealable">
+            Welcome to Waves of Wonder, a celebration of the six-year anniversary of the Terminal B water feature at LaGuardia Airport. On this website, you can find important event details, including the date, location, and available food options. You can also learn more about the water feature and what to expect during your visit. This event is for New York City residents, out-of-town visitors, and travelers passing through Terminal B.
+        </p>
+
+        <h2 id="schedule">Event Schedule</h2>
+        <p class="revealable">
+            Date: Friday, November 13, 2026
+        </p>
+
+        <p class="revealable">
+            Time: 6:00 AM to 11:59 PM
+        </p>
+
+        <p class="revealable">
+            Location: Terminal B, Level 4
+        </p>
+
+        <p class="revealable">
+            Address: 94-00 Grand Central Pkwy, East Elmhurst, NY 11371
+        </p>
+
+        <img src="./img/Water Feature.png" alt="A moving image of the Statue of Liberty displayed in the water feature show" height="200"/>
+        <h3>NYC Water Feature Show</h3>
+        <p class="revealable">
+            Every 30 minutes, the water feature displays moving images of iconic New York City landmarks set to music.
+        </p>
+        <img src="./img/Food Hall.png" alt="A view of the Terminal B Food Hall featuring a variety of dining options" height="200"/>
+        <h3>Dining Options</h3>
+        <p class="revealable">
+        Explore a variety of food options available inside Terminal B.
+        </p>
+
+        <h4>Sit-Down Dining & Bars</h4>
+        <ul>
+            <li>Bar 212</li>
+            <li>Bar Veloce</li>
+            <li>Brooklyn Diner</li>
+            <li>Capital One Landing</li>
+            <li>Hunt & Fish Grill</li>
+            <li>Il Viaggio</li>
+            <li>Mulberry Street</li>
+            <li>Panorama Bar</li>
+            <li>Spirit & Bell</li>
+        </ul>
+
+        <h4>Fast Casual & Local Favorites</h4>
+        <ul>
+            <li>Beecher's Handmade Cheese</li>
+            <li>Dos Toros Taqueria</li>
+            <li>Green Leaf's</li>
+            <li>Hill Country Barbecue Market</li>
+            <li>Junior's Restaurant & Cheesecake</li>
+            <li>La Chula</li>
+            <li>Melt Shop</li>
+            <li>Mezze</li>
+            <li>Mi Casa Cantina</li>
+            <li>Shake Shack</li>
+            <li>Talde Noodle Bar</li>
+            <li>Tony + Benny's Pizza Parlor</li>
+            <li>Wendy's</li>
+        </ul>
+
+        <h4>Cafes, Bakeries & Grab-and-Go</h4>
+        <ul>
+            <li>5 Boroughs Food Emporium</li>
+            <li>District Market</li>
+            <li>Dunkin'</li>
+            <li>Irving Farm Coffee Roasters</li>
+            <li>NY Creperie</li>
+            <li>Starbucks</li>
+            <li>Sweetleaf Coffee Roasters</li>
+            <li>Uptown Essentials</li>
+            <li>Zaro's Family Bakery</li>
+        </ul>
+
+        <img src="./img/Terminal B Map.png" alt="A map showing the layout of Terminal B and directions to the event location for travelers" width="300"/>
+        <h3>Terminal B Map</h3>
+        <p class="revealable">
+            Use the map to find the water feature, dining areas, and event spaces inside Terminal B.
+        </p>
+
+       <div id="success-modal" class="modal">
+        <div class="modal-container">
+        <div class="modal-item">
+            <p id="modal-text">
+                Thank you for your RSVP! We look forward to seeing you at Waves of Wonder!
+            </p>
+        </div>
+
+        <div class="modal-item">
+            <img src="./img/Water Feature.png" alt="A moving image of the Statue of Liberty displayed in the water feature show" height="200"/>
+        </div>
+    </div>
+</div>
+
+<div id="rsvp">
+    <h2>RSVP</h2>
+
+    <div class="rsvp-container">
+        <div class="rsvp-para">
+            <p>Join us in celebrating the six-year anniversary of the Terminal B Water Feature at LaGuardia Airport! RSVP today to reserve your spot and enjoy spectacular water shows, delicious dining options, and a memorable experience with fellow visitors. We look forward to celebrating with you!</p>
+        </div>
+
+        <div class="rsvp-participants">
+            <p>🎟️ Amir from Dallas, TX has RSVP'd.</p>
+            <p>🎟️ Eashan from Toronto, ON has RSVP'd.</p>
+            <p>🎟️ Addison from Kansas City, MO has RSVP'd.</p>
+        </div>
+    </div>
+
+    <div class="form-container">
+    
+    <form id="rsvp-form" title="rsvp-form">
+        <label for="name">First Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+        
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+        
+        <label for="state">City, State Code:</label><br>
+        <input type="text" id="state" name="state"><br><br>
+    </form>
+
+        <button id="rsvp-button">Submit RSVP</button>
+    </div>      
+</div>
+
+        <h2 id="links">Links</h2>
+
+        <a class="block" href="https://www.laguardiaairport.com/explore-lga/airport-map">
+            <article>
+                <h3>LaGuardia Airport Maps</h3>
+                <p>View official airport and terminal maps to help locate the event, restaurants, and other airport services.</p>
+            </article>
+        </a>
+            
+        <a class="block" href="https://www.laguardiaairport.com/flights">
+            <article>
+                <h3>Flight Information</h3>
+                <p>Check arrivals and departures before visiting the airport for the event.</p>
+            </article>
+        </a>
+
+     <script src="index.js"></script>
+    </body>
+</html>
