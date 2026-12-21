@@ -1,7 +1,7 @@
 # Waves of Wonder
 
 ## Live Website
-[Visit Waves of Wonder](https://fun-pecan-software-572.vscodeedu.app/)
+[Waves of Wonder](https://fun-pecan-software-572.vscodeedu.app/)
 
 ## About the Project
 Waves of Wonder is an interactive event website celebrating the six-year anniversary of the Terminal B water feature at LaGuardia Airport. The website provides visitors with event information, including the schedule, location, dining options, and helpful airport resources. Visitors can also RSVP to the event through an interactive form.
